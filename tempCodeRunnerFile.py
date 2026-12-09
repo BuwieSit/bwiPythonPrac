@@ -1,0 +1,1 @@
+statCode = input("Enter Status Code (S/M/W/D): ").upper()
